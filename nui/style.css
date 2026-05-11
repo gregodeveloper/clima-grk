@@ -1,0 +1,167 @@
+body { 
+    font-family: 'Inter', sans-serif; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh; 
+    overflow: hidden; 
+    margin: 0; 
+    user-select: none; 
+}
+
+#container { 
+    background: linear-gradient(145deg, #121212 0%, #1e1e1e 100%);
+    width: 500px; 
+    padding: 40px; 
+    border-radius: 12px; 
+    border: 1px solid #333;
+    color: #e0e0e0; 
+    box-shadow: 0 20px 50px rgba(0,0,0,0.7), inset 0 1px 0 rgba(255,255,255,0.05); 
+}
+
+.header { 
+    text-align: center; 
+    margin-bottom: 35px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+    padding-bottom: 20px;
+}
+
+.header h1 {
+    font-weight: 800; 
+    font-size: 1.6rem; 
+    color: #ffffff; 
+    letter-spacing: 2px;
+    margin: 0 0 5px 0;
+    text-transform: uppercase;
+}
+
+.header p {
+    font-weight: 300;
+    font-size: 0.85rem;
+    color: #888;
+    margin: 0;
+}
+
+.input-group { 
+    margin-bottom: 30px; 
+    position: relative; 
+}
+
+label { 
+    display: block; 
+    margin-bottom: 10px; 
+    font-size: 0.8rem; 
+    color: #999; 
+    text-transform: uppercase; 
+    font-weight: 600; 
+    letter-spacing: 1px;
+}
+
+input[type="text"] { 
+    width: 100%; 
+    padding: 16px; 
+    background: rgba(0, 0, 0, 0.3); 
+    border: 1px solid #444; 
+    color: white; 
+    border-radius: 6px; 
+    box-sizing: border-box; 
+    font-size: 1.05rem; 
+    transition: all 0.3s ease; 
+}
+
+input[type="text"]:focus { 
+    outline: none; 
+    border-color: #ffffff; 
+    background: rgba(0, 0, 0, 0.5);
+    box-shadow: 0 0 15px rgba(255,255,255,0.05);
+}
+
+#results { 
+    background: #1a1a1a; 
+    border-radius: 0 0 6px 6px; 
+    max-height: 220px; 
+    overflow-y: auto; 
+    position: absolute; 
+    width: 100%; 
+    z-index: 10; 
+    border-left: 1px solid #444; 
+    border-right: 1px solid #444; 
+    border-bottom: 1px solid #444; 
+    display: none; 
+    box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+}
+
+.result-item { 
+    padding: 14px 16px; 
+    cursor: pointer; 
+    border-bottom: 1px solid #2a2a2a; 
+    font-size: 0.95rem; 
+    color: #bbb; 
+    transition: all 0.2s;
+}
+
+.result-item:hover { 
+    background: linear-gradient(90deg, #ffffff 0%, #e0e0e0 100%); 
+    color: #000; 
+    font-weight: 600; 
+}
+
+input[type="range"] { 
+    width: 100%; 
+    cursor: pointer; 
+    margin-bottom: 10px; 
+    accent-color: #ffffff; 
+}
+
+#intervalVal { 
+    font-size: 0.95rem; 
+    color: #ffffff; 
+    font-weight: 600; 
+    display: block; 
+    text-align: right; 
+}
+
+.button-group {
+    display: flex;
+    gap: 15px;
+    margin-top: 40px;
+}
+
+#saveBtn { 
+    flex: 2;
+    padding: 16px; 
+    background: linear-gradient(135deg, #ffffff 0%, #d4d4d4 100%); 
+    color: #000; 
+    border: none; 
+    font-weight: 800; 
+    cursor: pointer; 
+    border-radius: 6px; 
+    font-size: 1rem; 
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+    transition: transform 0.2s, box-shadow 0.2s; 
+}
+
+#saveBtn:hover { 
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(255,255,255,0.2);
+}
+
+#closeBtn { 
+    flex: 1;
+    padding: 16px; 
+    background: rgba(255, 255, 255, 0.05); 
+    border: 1px solid rgba(255, 255, 255, 0.1); 
+    color: #aaa; 
+    cursor: pointer; 
+    border-radius: 6px; 
+    font-size: 0.9rem; 
+    text-transform: uppercase; 
+    font-weight: 600;
+    transition: all 0.2s; 
+}
+
+#closeBtn:hover { 
+    background: rgba(255, 255, 255, 0.1); 
+    color: #fff;
+}
